@@ -2,16 +2,6 @@
 
 ## When Similarity Fails: Investigating Anomaly Aware Retrieval in RAMSAD
 
-**Student:** Samarth Kansal  
-**Institution:** IIT Roorkee  
-**Track:** Reproducibility
-
-## Project Objective
-
-This project aims to reproduce the original RAMSAD
-framework and investigate whether its retrieval
-aggregation mechanism overlooks rare but relevant
-anomalous patterns in time series.
 
 ## Resources
 
@@ -19,18 +9,9 @@ anomalous patterns in time series.
 - Original Repository: https://github.com/Hendrix8/RAMSAD
 - Daily Progress Log: https://docs.google.com/document/d/1CrqsNREP9PSioM7ijfAyXfV5BTJV_Pee6TTQeiX9cwc/edit?usp=sharing
 
-## Project Plan
 
-- Reproduce the original framework.
-- Investigate limitations of frequency based aggregation.
-- Experiment with anomaly aware retrieval.
-- Compare alternative similarity measures.
-- Evaluate performance and computational overhead.
 
-## Current Status
 
-Understanding the original paper and setting up the
-reproducibility experiments.
 
 
 <div align="center">
